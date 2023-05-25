@@ -18,6 +18,8 @@ git remote add w3c git@github.com:w3c/aria-practices.git
 
 WAICリポジトリを最新の本家のコミットまで追随するには次の手順をなぞってください。
 
+※この手順によって本家で行われた変更が日本語版に適用されることはありません。
+
 作業は`main`ブランチで実行します。
 
 ```bash
