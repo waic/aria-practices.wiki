@@ -27,13 +27,13 @@ git checkout main
 `main`ブランチを`w3c`から最新化
 
 ```bash
-git pull w3c
+git pull w3c main
 ```
 
 `origin` = WAICのリポジトリにpush
 
 ```bash
-git push origin
+git push origin main
 ```
 
 ## 現在公開中のAPGのバージョンを特定する
