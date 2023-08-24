@@ -106,60 +106,63 @@ git push origin main
 
 前提条件：この文書冒頭の「リポジトリをチェックアウトする」は済ませてあること。
 
-1. リポジトリを最新状態にする
+### 1. リポジトリを最新状態にする
 
-	```
-	git fetch --all
-	```
+```
+git fetch --all
+```
 
-2. 作業用ブランチを作成する
+### 2. 作業用ブランチを作成する
 
-	```
-	git checkout -b button-ja origin/waic-main
-	```
+```
+git checkout -b button-ja origin/waic-main
+```
 
-3. 以下のURLから翻訳元のリビジョンを特定する  
-	<https://github.com/w3c/wai-aria-practices/tree/publication/_external>
+### 3. 以下のURLから翻訳元のリビジョンを特定する
 
-	```
-	aria-practices @ {ハッシュ値}
-	```
+<https://github.com/w3c/wai-aria-practices/tree/publication/_external>
 
-	リンクをたどり、URL末尾のコミットハッシュを控えておく
+```
+aria-practices @ {ハッシュ値}
+```
 
-4. 翻訳するファイルを特定する  
-	Button Patternの場合：content/patterns/button/button-pattern.html
+リンクをたどり、URL末尾のコミットハッシュを控えておく。
 
-5. 翻訳するファイルを翻訳元のリビジョンに合わせる
+### 4. 翻訳するファイルを特定する
 
-	```
-	git checkout {ハッシュ値} content/patterns/button/button-pattern.html
-	```
+Button Patternの場合：`content/patterns/button/button-pattern.html`
 
-	`{ハッシュ値}`には3番目の手順で取得したコミットハッシュを指定する。
+### 5. 翻訳するファイルを翻訳元のリビジョンに合わせる
 
-6. 翻訳する。
-	`<h1>`の直下くらいに翻訳元リビジョンを記載しておく。
+```
+git checkout {ハッシュ値} content/patterns/button/button-pattern.html
+```
 
-	```
-	<h1>Button Pattern</h1>
-	<!-- 翻訳元リビジョン: https://github.com/w3c/aria-practices/tree/d6cf9d8db772603a456e7d7ef52e409d39124301 -->
-	```
+`{ハッシュ値}`には3番目の手順で取得したコミットハッシュを指定する。
 
-	参考
+### 6. 翻訳する。
 
-	- [ChatGPTを使用して翻訳する]
+`<h1>`の直下くらいに翻訳元リビジョンを記載しておく。
 
-7. 変更をコミットする
+```
+<h1>Button Pattern</h1>
+<!-- 翻訳元リビジョン: https://github.com/w3c/aria-practices/tree/d6cf9d8db772603a456e7d7ef52e409d39124301 -->
+```
 
-	```
-	git commit -m "○○○を日本語化する"
-	```
+#### 参考
 
-8. リモートリポジトリへpushする
+- [[ChatGPTを使用して翻訳する]]
 
-	```
-	git push
-	```
+### 7. 変更をコミットする
 
-9. プルリクエストを作成し、誰かにレビュー依頼する。
+```
+git commit -m "○○○を日本語化する"
+```
+
+### 8. リモートリポジトリへpushする
+
+```
+git push
+```
+
+### 9. プルリクエストを作成し、誰かにレビュー依頼する。
