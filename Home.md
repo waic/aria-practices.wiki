@@ -146,6 +146,10 @@ git push origin main
 	<!-- 翻訳元リビジョン: https://github.com/w3c/aria-practices/tree/d6cf9d8db772603a456e7d7ef52e409d39124301 -->
 	```
 
+	参考
+
+	- [ChatGPTを使用して翻訳する]
+
 7. 変更をコミットする
 
 	```
