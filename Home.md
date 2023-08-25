@@ -162,7 +162,7 @@ git commit -m "○○○を日本語化する"
 ### 8. リモートリポジトリへpushする
 
 ```
-git push
+git push -u origin button-ja
 ```
 
 ### 9. プルリクエストを作成し、誰かにレビュー依頼する。
