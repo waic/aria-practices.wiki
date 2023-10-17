@@ -6,9 +6,10 @@ WAICのaria-practicesリポジトリをチェックアウトする
 git clone git@github.com:waic/aria-practices.git
 ```
 
-[本家のリポジトリ](https://github.com/w3c/aria-practices)をリモート`w3c`として登録する。
+リポジトリに移動し、[本家のリポジトリ](https://github.com/w3c/aria-practices)をリモート`w3c`として登録する。
 
 ```bash
+cd aria-practices
 git remote add w3c git@github.com:w3c/aria-practices.git
 ```
 
