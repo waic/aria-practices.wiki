@@ -53,7 +53,7 @@ git push origin main
 |-------------------------------------------------------|--------------------------------------------------------------------------------------|:-------------:|
 | Home                                                  | https://www.w3.org/WAI/ARIA/apg/                                                     |               |
 | Read Me First                                         | https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/                             |               |
-| Patterns                                              | https://www.w3.org/WAI/ARIA/apg/patterns/                                            |       ✔       |
+| Patterns                                              | https://www.w3.org/WAI/ARIA/apg/patterns/                                            |               |
 | Accordion (Sections With Show/Hide Functionality)     | https://www.w3.org/WAI/ARIA/apg/patterns/accordion/                                  |               |
 | Alert                                                 | https://www.w3.org/WAI/ARIA/apg/patterns/alert/                                      |       ✔       |
 | Alert and Message Dialogs                             | https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/                                |               |
